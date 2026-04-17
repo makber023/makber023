@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey there, I'm Akbar
 
-<!--
-**makber023/makber023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer | Building Scalable Solutions**
 
-Here are some ideas to get you started:
+Passionate about crafting modern web applications with clean code and exceptional user experiences. Specialized in Next.js and TypeScript ecosystems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Frontend**  
+Next.js • React • TypeScript • Tailwind CSS • HTML/CSS
+
+**Backend**  
+Node.js • Express • Prisma • NextAuth • REST APIs
+
+**Data**  
+PostgreSQL • MySQL • MongoDB
+
+## Projects
+
+🛍️ **[Mahram Official](https://mahramofficial.com)** - Luxury e-commerce platform for perfumes, oud, watches & accessories built with WooCommerce
+
+💼 **[Portfolio Website](https://malikakbar.com)** - Personal portfolio showcasing my work and skills
+
+📝 **[Blog](https://blog.malikakbar.com)** - Technical writing on web development and best practices
+
+⚡ **[Admin Dashboard](https://m-admin-ecommerce-dashboard.vercel.app)** - E-commerce admin panel with NextAuth, Prisma & PostgreSQL
+
+## Connect With Me
+
+📧 **Email:** makber023@gmail.com  
+💼 **LinkedIn:** www.linkedin.com/in/m-akber023 
+🌐 **Website:** [malikakbar.com](https://malikakbar.com)
